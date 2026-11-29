@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>ObEdit</title>
+  <path d="M13 4H45L60 19V51A9 9 0 0 1 51 60H13A9 9 0 0 1 4 51V13A9 9 0 0 1 13 4Z" fill="#ffffff" stroke="#1f2328" stroke-width="4"/>
+  <path d="M45 4V14A5 5 0 0 0 50 19H60" stroke="#1f2328" stroke-width="4"/>
+  <path d="M15 20H37" stroke="#c3c9d1" stroke-width="3.5"/>
+  <g stroke="#1f2328" stroke-width="3.5">
+    <circle cx="21" cy="40" r="5"/>
+    <circle cx="36" cy="40" r="5"/>
+    <path d="M31 29V45"/>
+  </g>
+  <path d="M47 29V47" stroke="#16a34a" stroke-width="3.5"/>
+</svg>
