@@ -25,7 +25,7 @@
 - **Compare** with a tab, the clipboard or a file, both sides editable.
 - **Regex find and replace** across tabs, column mode and multiple carets.
 - **JSON** format, minify and JSONPath query; math expressions; Base64.
-- **Folder tree**, go to file, two sides, terminal (PowerShell, cmd, WSL).
+- **Folder tree**, go to file, two sides, terminal (PowerShell, cmd, WSL; the shell on Linux).
 - Unsaved text survives restarts. 28 encodings, 28 languages highlighted.
 
 ## Download
@@ -33,12 +33,15 @@
 Get the latest build from **[Releases](https://github.com/obroom/obedit/releases)**.
 
 - Windows 10 / 11, x64. One 3.6 MB exe, nothing to install.
+- Linux, x86_64 and arm64, on GTK 4 and WebKitGTK 6 (Ubuntu 24.04+, Debian 13, Fedora, Arch…):
+  - `.deb`: `sudo apt install ./obedit_<version>-1_amd64.deb`, then run `obedit`.
+  - `.tar.gz`: unpack anywhere and run `obedit`.
 
 | Platform | Status |
 |---|---|
 | Windows | Available |
+| Linux | Available |
 | macOS | Coming soon |
-| Linux | Coming soon |
 
 ## Feedback
 

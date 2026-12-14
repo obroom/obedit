@@ -25,7 +25,7 @@
 - **文本对比**：与标签页、剪贴板或文件，两边都能改。
 - **正则查找替换**，可跨标签；列选择、多光标。
 - **JSON** 格式化、压缩、JSONPath 查询；数学表达式计算；Base64。
-- **文件夹树**、转到文件、左右两栏、终端（PowerShell、cmd、WSL）。
+- **文件夹树**、转到文件、左右两栏、终端（PowerShell、cmd、WSL；Linux 上是系统的 shell）。
 - 未保存的内容重启不丢。28 种编码，28 种语言语法高亮。
 
 ## 下载
@@ -33,12 +33,16 @@
 最新版在 **[Releases](https://github.com/obroom/obedit/releases)**。
 
 - Windows 10 / 11，x64。一个 3.6 MB 的 exe，不用安装。
+- Linux，x86_64 和 arm64，需要 GTK 4 和 WebKitGTK 6（Ubuntu 24.04+、Debian 13、Fedora、Arch…）：
+  - `.deb`：`sudo apt install ./obedit_<版本>-1_amd64.deb`，然后运行 `obedit`。
+  - `.tar.gz`：解压到任意位置，运行 `obedit`。
+  - Flatpak：`flatpak install --user obedit-<版本>-linux-x86_64.flatpak`，然后 `flatpak run io.github.obroom.ObEdit`。
 
 | 平台 | 状态 |
 |---|---|
 | Windows | 已发布 |
+| Linux | 已发布 |
 | macOS | 即将推出 |
-| Linux | 即将推出 |
 
 ## 反馈
 
