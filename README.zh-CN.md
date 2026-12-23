@@ -5,7 +5,7 @@
 <h1 align="center">ObEdit</h1>
 
 <p align="center">
-  更好的编辑器：轻巧、秒开、流畅。
+  更好用的编辑器：轻巧、秒开、流畅。
 </p>
 
 <p align="center">
