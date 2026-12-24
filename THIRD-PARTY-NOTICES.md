@@ -91,3 +91,48 @@ not be used in advertising or otherwise to promote the sale, use or other
 dealings in these Data Files or Software without prior written
 authorization of the copyright holder.
 ```
+
+## VTE (the Linux Flatpak only)
+
+- Project: <https://gitlab.gnome.org/GNOME/vte>
+- Version: 0.84.0, unmodified, built into the Flatpak for the terminal and
+  linked dynamically. Source:
+  <https://download.gnome.org/sources/vte/0.84/vte-0.84.0.tar.xz>
+- License: GNU Lesser General Public License, version 3 or later; its text is
+  in the Flatpak beside this file (`/app/share/licenses/…/vte/`). The .deb and the
+  .tar.gz use the system's own VTE, as all Linux packages use the system's
+  GTK 4 and WebKitGTK.
+
+## SwiftTerm (the macOS app only)
+
+- Project: <https://github.com/migueldeicaza/SwiftTerm>
+- Version: 1.11.2, unmodified, built into the macOS app (a Swift package of
+  `app/mac`) for the terminal.
+
+```
+MIT License
+
+Copyright (c) 2019-2022 Miguel de Icaza (https://github.com/migueldeicaza)
+Copyright (c) 2017-2019, The xterm.js authors (https://github.com/xtermjs/xterm.js)
+Copyright (c) 2014-2016, SourceLair Private Company (https://www.sourcelair.com)
+Copyright (c) 2012-2013, Christopher Jeffrey (https://github.com/chjj/)
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+```
