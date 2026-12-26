@@ -35,7 +35,7 @@
 
 最新版在 **[Releases](https://github.com/obroom/obedit/releases)**。
 
-- Windows 10 / 11，x64：`obedit-v<版本>-windows-x64.zip`。解压后运行 `obedit.exe`，只有一个 4.3 MB 的文件，不用安装。
+- Windows 10 / 11，x64：`obedit-v<版本>-windows-x64.zip`。解压后运行 `obedit.exe`，只有一个 4.2 MB 的文件，不用安装。
 - macOS 13 或更新，Apple 芯片和 Intel 都支持：`ObEdit-<版本>-universal.dmg`。打开后把 ObEdit 拖进“应用程序”。已由 Apple 公证。
 - Linux，x86_64 和 arm64，需要 GTK 4 和 WebKitGTK 6（Ubuntu 24.04+、Debian 13、Fedora、Arch…）：
   - `.deb`：`sudo apt install ./obedit_<版本>-1_amd64.deb`，然后运行 `obedit`。

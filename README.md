@@ -35,7 +35,7 @@
 
 Get the latest build from **[Releases](https://github.com/obroom/obedit/releases)**.
 
-- Windows 10 / 11, x64: `obedit-v<version>-windows-x64.zip`. Unzip and run `obedit.exe`, one 4.3 MB file; nothing to install.
+- Windows 10 / 11, x64: `obedit-v<version>-windows-x64.zip`. Unzip and run `obedit.exe`, one 4.2 MB file; nothing to install.
 - macOS 13 or later, Apple silicon and Intel: `ObEdit-<version>-universal.dmg`. Open it and drag ObEdit into Applications. Signed, and notarized by Apple.
 - Linux, x86_64 and arm64, on GTK 4 and WebKitGTK 6 (Ubuntu 24.04+, Debian 13, Fedora, Arch…):
   - `.deb`: `sudo apt install ./obedit_<version>-1_amd64.deb`, then run `obedit`.
